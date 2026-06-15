@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+beautifulsoup4
+langchain
+langchain-google-genai
+psycopg2-binary
+SQLAlchemy
+python-dotenv

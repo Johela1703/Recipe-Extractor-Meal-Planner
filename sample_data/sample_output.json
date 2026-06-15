@@ -1,0 +1,60 @@
+{
+  "recipe_details": {
+    "title": "Grilled Cheese Sandwich",
+    "cuisine_type": "American",
+    "prep_time": "5 mins",
+    "cook_time": "5 mins",
+    "total_time": "10 mins",
+    "servings": "1",
+    "difficulty_level": "Easy"
+  },
+  "ingredients": [
+    {
+      "quantity": "2",
+      "unit": "slices",
+      "item": "bread"
+    },
+    {
+      "quantity": "1",
+      "unit": "slice",
+      "item": "cheese"
+    },
+    {
+      "quantity": "1",
+      "unit": "tablespoon",
+      "item": "butter"
+    }
+  ],
+  "instructions": [
+    "Butter one side of each slice of bread.",
+    "Place one slice of bread butter-side-down in a hot skillet.",
+    "Top with cheese, then the other slice of bread, butter-side-up.",
+    "Grill until golden brown, then flip and grill the other side until golden brown.",
+    "Serve hot."
+  ],
+  "nutrition": {
+    "calories": "350 kcal",
+    "protein": "15 g",
+    "carbs": "30 g",
+    "fat": "20 g"
+  },
+  "substitutions": [
+    "Use mayonnaise instead of butter for a tangier flavor.",
+    "Add a slice of tomato for extra flavor and nutrition.",
+    "Use a different type of cheese, like provolone or cheddar."
+  ],
+  "shopping_list": {
+    "Dairy": [
+      "cheese",
+      "butter"
+    ],
+    "Pantry": [
+      "bread"
+    ]
+  },
+  "related_recipes": [
+    "Tomato Soup",
+    "French Fries",
+    "Classic American Burger"
+  ]
+}

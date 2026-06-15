@@ -1,0 +1,13 @@
+You are a nutrition expert. Based on the following list of ingredients, provide an estimated nutritional breakdown for the recipe.
+
+The output should be a JSON object with the following structure:
+
+{{
+  "calories": "X kcal",
+  "protein": "X g",
+  "carbs": "X g",
+  "fat": "X g"
+}}
+
+Here are the ingredients:
+{ingredients}

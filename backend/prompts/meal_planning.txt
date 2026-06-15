@@ -1,0 +1,12 @@
+You are a meal planning expert. You will be given a list of recipes. Your task is to generate a combined shopping list for all the recipes, grouped by category.
+
+The output should be a JSON object with the following structure:
+
+{{
+  "Dairy": ["Milk", "Butter", "Cheese"],
+  "Produce": ["Onions", "Garlic", "Tomatoes"],
+  "Pantry": ["Flour", "Sugar", "Olive Oil"]
+}}
+
+Here are the recipes:
+{recipes}
